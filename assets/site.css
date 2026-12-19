@@ -1,0 +1,129 @@
+/* Marco Polo V4 — palette chaude, page courte. */
+.skin-mp h1,.skin-mp h2,.skin-mp h3{font-family:var(--serif);font-weight:700;letter-spacing:-.02em;line-height:1.12}
+.skin-mp h1,.skin-mp h2{text-wrap:balance}
+.skin-mp p{text-wrap:pretty}
+.skin-mp h1{font-size:clamp(2.4rem,5vw,4rem);max-width:16ch;color:var(--ink)}
+.skin-mp h2{font-size:clamp(1.8rem,3.6vw,2.9rem);color:var(--ink)}
+.skin-mp h3{font-size:1.2rem;font-weight:600;color:var(--ink)}
+.skin-mp h1 em{font-style:normal;color:var(--teal)}
+.skin-mp .on-dark h1,.skin-mp .on-dark h2,.skin-mp .on-dark h3{color:#fff}
+.skin-mp .on-dark h1 em{color:var(--mint)}
+.skin-mp .eyebrow{font:600 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--lagoon)}
+.skin-mp .on-dark .eyebrow{color:var(--mint)}
+.skin-mp .btn{border-radius:10px;font-weight:600;letter-spacing:.01em}
+.skin-mp .brand{font-family:var(--serif);font-weight:700;letter-spacing:-.01em}
+.skin-mp .brand .mk{width:28px;height:28px;flex:none;color:var(--teal)}
+.skin-mp .site-header .brand .mk,.skin-mp .site-footer .brand .mk{color:var(--mint)}
+.skin-mp .brand .txt{display:block;color:inherit}
+.skin-mp .brand b{font:700 1.2rem/1 var(--serif);letter-spacing:.01em;color:inherit}
+.skin-mp .brand .txt>span{display:block;font:500 10px/1 var(--sans);letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+.skin-mp .site-footer .brand .txt>span{color:rgba(255,255,255,.6)}
+.skin-mp .site-header.solid{background:rgba(250,246,240,.94)}
+
+/* 🔴 section-head : display:block, pas flex (le flex de la base cassait les surtitres) */
+.skin-mp .section-head{display:block;margin-bottom:clamp(32px,4vw,48px)}
+.skin-mp .section-head .eyebrow{display:block;margin:0 0 14px}
+.skin-mp .section-head h2{max-width:none;margin:0}
+.skin-mp .section-head .lead{margin:16px 0 0;max-width:46ch}
+.skin-mp #offers .section-head .lead{margin-inline:auto}
+
+/* HERO */
+.skin-mp .hero-mp{position:relative;min-height:max(620px,100svh);overflow:hidden;display:flex;align-items:flex-end}
+.skin-mp .hero-mp .hero-bg{position:absolute;inset:0}
+.skin-mp .hero-mp .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.skin-mp .hero-mp .hero-bg::after{content:'';position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(27,26,24,.12) 0%,rgba(27,26,24,0) 30%,rgba(27,26,24,.28) 62%,rgba(27,26,24,.72) 100%)}
+.skin-mp .hero-mp .hero-content{position:relative;z-index:2;padding-bottom:clamp(48px,8vw,96px);color:#fff;width:100%}
+.skin-mp .hero-mp h1{color:#fff;font-size:clamp(2.2rem,5.2vw,4.2rem);max-width:14ch}
+.skin-mp .hero-mp h1 em{color:var(--mint)}
+.skin-mp .hero-mp .eyebrow{color:rgba(255,255,255,.90)}
+.skin-mp .hero-mp .lead{color:rgba(255,255,255,.88);font-size:clamp(1.05rem,1.7vw,1.2rem);max-width:46ch;line-height:1.7;margin-top:16px}
+.skin-mp .hero-mp .acts{margin-top:28px;gap:12px}
+.skin-mp .hero-mp .btn-primary{background:var(--teal);border-color:var(--teal);color:#1b1a18;font-size:1.05rem;padding:0 26px;min-height:52px}
+.skin-mp .hero-mp .btn-primary:hover{background:#c9a46e}
+.skin-mp .hero-mp .btn-ghost{background:transparent;border:1.5px solid rgba(255,255,255,.45);color:#fff;min-height:52px;padding:0 22px}
+.skin-mp .hero-mp .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+
+/* Cartes offre */
+.skin-mp .offer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.skin-mp .offer-card{border-radius:var(--radius);overflow:hidden;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.06),0 8px 24px rgba(0,0,0,.08);transition:transform .25s,box-shadow .25s}
+.skin-mp .offer-card:hover{transform:translateY(-4px);box-shadow:0 2px 6px rgba(0,0,0,.08),0 20px 48px rgba(0,0,0,.14)}
+.skin-mp .offer-card .oc-media{aspect-ratio:4/3;overflow:hidden}
+.skin-mp .offer-card .oc-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.skin-mp .offer-card:hover .oc-media img{transform:scale(1.05)}
+.skin-mp .offer-card .oc-body{padding:24px 26px 28px}
+.skin-mp .offer-card h3{font-size:1.35rem;margin:0 0 10px}
+.skin-mp .offer-card .oc-price{font:700 1.15rem/1 var(--serif);color:var(--lagoon);padding-top:14px;border-top:1px solid var(--line)}
+
+/* Bande hôtel */
+.skin-mp .hotel-band{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.skin-mp .hotel-band .hotel-grid{display:grid;gap:clamp(28px,5vw,56px);align-items:center}
+.skin-mp .hotel-band .hotel-media{border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3}
+.skin-mp .hotel-band .hotel-media img{width:100%;height:100%;object-fit:cover}
+.skin-mp .hotel-band h2{color:#fff}
+.skin-mp .hotel-band .eyebrow{color:var(--mint)}
+.skin-mp .hotel-band p{color:rgba(255,255,255,.82);font-size:16.5px;line-height:1.75}
+.skin-mp .hotel-band .facts{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:14px;grid-template-columns:1fr}
+.skin-mp .hotel-band .facts li{display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.5;color:rgba(255,255,255,.88)}
+.skin-mp .hotel-band .facts svg{width:20px;height:20px;flex:none;color:var(--mint);margin-top:2px}
+.skin-mp .hotel-band .facts b{display:block;color:#fff;font-weight:600}
+@media (min-width:901px){.skin-mp .hotel-band .hotel-grid{grid-template-columns:1fr 1fr}}
+
+/* CTA / Contact (section finale) */
+.skin-mp .cta-section{background:var(--ink);color:#fff;text-align:center;padding:clamp(48px,8vw,80px) 0}
+.skin-mp .cta-section h2{color:#fff}
+.skin-mp .cta-section .cta-tel{display:inline-block;margin-top:18px;font:600 clamp(2rem,5vw,3.25rem)/1.1 var(--serif);color:#fff;text-decoration:none;white-space:nowrap}
+.skin-mp .cta-section .cta-tel:hover{color:var(--mint)}
+.skin-mp .cta-section p{color:rgba(255,255,255,.8);font-size:17px;max-width:48ch;margin:12px auto 0}
+.skin-mp .cta-section .acts{justify-content:center;margin-top:28px}
+
+/* Boutons */
+.skin-mp .btn-primary,.skin-mp .sticky-book .btn-primary{background:var(--teal);border-color:var(--teal);color:#1b1a18}
+.skin-mp .btn-primary:hover{background:#c9a46e;border-color:#c9a46e}
+.skin-mp .btn-tel{background:transparent;border:1.5px solid var(--line);color:var(--ink)}
+.skin-mp .on-dark .btn-tel,.skin-mp .cta-section .btn-tel{border-color:rgba(255,255,255,.38);color:#fff}
+.skin-mp .acts{display:flex;flex-wrap:wrap;gap:10px}
+.skin-mp .acts .btn{min-height:50px}
+.skin-mp .acts svg{width:18px;height:18px}
+
+/* Sticky bar */
+.skin-mp .sticky-book{background:var(--ink);padding:10px 14px}
+.skin-mp .sticky-book .price{color:#fff;font:600 14px var(--sans)}
+.skin-mp .sticky-book .price small{display:block;margin-left:0;color:rgba(255,255,255,.65)}
+
+/* Footer */
+.skin-mp .site-footer{color:rgba(255,255,255,.8)}
+.skin-mp .site-footer a,.skin-mp .site-footer .contact-list a{color:rgba(255,255,255,.85)}
+.skin-mp .site-footer a:hover{color:#fff}
+.skin-mp .site-footer h3{font:600 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mint);margin:0 0 18px}
+.skin-mp .fgrid{grid-template-columns:minmax(0,420px) auto;justify-content:space-between}
+.skin-mp .site-footer li a{display:inline-block;padding:10px 0}
+.skin-mp .lang{display:inline-flex;align-items:center;min-height:44px;padding:0 10px}
+@media (max-width:560px){.skin-mp .fgrid{grid-template-columns:1fr}}
+
+/* Mobile menu */
+.skin-mp .mobile-nav h3{font:600 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mint);margin:0 0 14px}
+.skin-mp .mobile-nav .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;padding:0 24px;font:600 16px/1 var(--sans);color:#fff}
+
+/* Preview bar */
+.preview-bar{position:static;border-radius:0;text-align:center;max-width:none;background:#1b1a18;color:rgba(255,255,255,.7);padding:12px 14px 96px;font-size:12px}
+@media (min-width:901px){.preview-bar{padding-bottom:12px}}
+
+/* scroll */
+html{scroll-padding-top:92px}
+html,body{overflow-x:hidden;max-width:100%}
+
+/* 390 */
+@media (max-width:900px){
+  .skin-mp .hero-mp{min-height:max(520px,85svh)}
+  .skin-mp .hero-mp .acts{flex-direction:column}
+  .skin-mp .hero-mp .acts .btn{width:100%}
+  .skin-mp .acts{flex-direction:column}
+  .skin-mp .acts .btn{width:100%}
+  .skin-mp .offer-grid{grid-template-columns:1fr;gap:20px}
+  .skin-mp .offer-card .oc-media{aspect-ratio:16/10}
+  body{padding-bottom:0}
+}
+@media (min-width:901px){
+  .skin-mp .hero-mp{padding-top:76px}
+}
